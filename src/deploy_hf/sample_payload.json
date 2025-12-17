@@ -1,0 +1,19 @@
+{
+  "region": "North",
+  "primary_role": "Lord",
+  "alignment": "Neutral",
+  "status": "Alive",
+  "species": "Human",
+  "honour_1to5": 4,
+  "ruthlessness_1to5": 2,
+  "intelligence_1to5": 5,
+  "combat_skill_1to5": 3,
+  "diplomacy_1to5": 4,
+  "leadership_1to5": 5,
+  "trait_strategic": 1,
+  "trait_impulsive": 0,
+  "trait_charismatic": 1,
+  "trait_vengeful": 0,
+  "trait_loyal": 1,
+  "trait_scheming": 0
+}

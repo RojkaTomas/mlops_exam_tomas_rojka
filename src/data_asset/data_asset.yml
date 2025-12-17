@@ -1,0 +1,5 @@
+$schema: https://azuremlschemas.azureedge.net/latest/data.schema.json
+name: got-raw-tabular
+description: GOT persona raw data (excel converted to MLTable)
+type: mltable
+path: ./data_mltable
